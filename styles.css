@@ -1,0 +1,97 @@
+
+:root{
+  --blue: #2B6CB0;
+  --pink: #FBCFE8;
+  --white: #ffffff;
+  --muted:#6B7280;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin:0;
+  color:#111827;
+  background: linear-gradient(180deg, var(--white) 0%, #f8fafc 100%);
+  -webkit-font-smoothing:antialiased;
+}
+.container{
+  max-width:var(--max-width);
+  margin:0 auto;
+  padding:1.25rem;
+}
+.site-header{
+  background: rgba(255,255,255,0.85);
+  position:sticky;
+  top:0;
+  backdrop-filter: blur(6px);
+  border-bottom:1px solid #eef2f7;
+  z-index:50;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand{ display:flex; align-items:center; text-decoration:none; color:inherit;}
+.logo{ width:80px; height:auto; object-fit:contain; border-radius:8px; margin-right:0.75rem; }
+.business-name{ margin:0; font-size:1.1rem; letter-spacing:0.06em; color:var(--blue); text-transform:capitalize;}
+.tagline{ margin:0; font-size:0.8rem; color:var(--muted);}
+
+.nav a{ margin-left:1rem; text-decoration:none; color:var(--muted); font-weight:600; }
+.nav a:hover{ color:var(--blue); }
+
+.hero{
+  padding:4rem 0;
+  background: linear-gradient(180deg, rgba(43,108,176,0.06), rgba(251,207,232,0.05));
+  text-align:center;
+}
+.hero-inner h2{ font-size:2rem; margin:0 0 0.5rem 0; color:var(--blue); }
+.lead{ color:var(--muted); margin:0 0 1.25rem 0; }
+.cta{
+  display:inline-block;
+  padding:0.75rem 1.25rem;
+  background:var(--blue);
+  color:var(--white);
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:700;
+}
+.section{ padding:3rem 0; }
+.section h3{ margin-top:0; color:var(--blue); }
+.about p{ color:var(--muted); max-width:760px; }
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1rem;
+  margin-top:1rem;
+}
+.card{
+  background:var(--white);
+  border-radius:12px;
+  padding:1rem;
+  box-shadow:0 6px 18px rgba(15,23,42,0.06);
+}
+.card-media{
+  height:140px;
+  border-radius:8px;
+  background: linear-gradient(135deg, rgba(43,108,176,0.12), rgba(251,207,232,0.12));
+  margin-bottom:0.75rem;
+}
+
+.contact a{ color:var(--blue); text-decoration:none; font-weight:600; }
+
+.footer{
+  padding:1.25rem 0;
+  text-align:center;
+  color:var(--muted);
+  border-top:1px solid #eef2f7;
+  background:transparent;
+}
+
+/* Responsive tweaks */
+@media (max-width:720px){
+  .header-inner{ flex-direction:column; align-items:flex-start; gap:0.5rem; }
+  .logo{ width:64px;}
+  .hero-inner{ padding:0 1rem; }
+}
